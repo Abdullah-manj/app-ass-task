@@ -1,11 +1,11 @@
-# TaskFlow — Flutter Internship Assignment (Weeks 1–3)
+# TaskFlow 
 
 ![Flutter](https://img.shields.io/badge/Flutter-3.x-blue?logo=flutter)
 ![Dart](https://img.shields.io/badge/Dart-3.x-blue?logo=dart)
 ![SharedPreferences](https://img.shields.io/badge/SharedPreferences-2.2.2-green)
 ![License](https://img.shields.io/badge/License-MIT-yellow)
 
-A complete Flutter Task Management application built as part of a 3-week internship program. The app demonstrates core Flutter concepts including UI building, navigation, state management, and local data persistence.
+A complete Flutter Task Management application 
 
 ---
 
@@ -18,7 +18,7 @@ The app includes:
 
 ## ✅ Features by Week
 
-### Week 1 — Basic Flutter & UI
+### Basic Flutter & UI
 - ✅ Login screen with `TextFormField` for email and password
 - ✅ Email format validation with regex
 - ✅ Password non-empty + minimum length validation
@@ -26,13 +26,13 @@ The app includes:
 - ✅ UI structured with `Column`, `Row`, `Container`, `Form`
 - ✅ Navigation from Login → Home using `Navigator.pushReplacement()`
 
-### Week 2 — State Management & Persistent Storage
+###  State Management & Persistent Storage
 - ✅ Counter app using `setState`
 - ✅ Increment / Decrement / Reset counter
 - ✅ Counter value saved with `SharedPreferences` (persists on restart)
 - ✅ To-do task list with Add, Display (`ListView`), and persistence
 
-### Week 3 — Final Task Management App
+### — Final Task Management App
 - ✅ Home screen displaying a list of tasks
 - ✅ Add tasks via bottom sheet dialog
 - ✅ Delete tasks (tap button or swipe to dismiss)
@@ -141,7 +141,7 @@ The APK will be at `build/app/outputs/flutter-apk/app-release.apk`
 
 ## 📁 Key Implementation Notes
 
-### Form Validation (Week 1)
+### Form Validation
 ```dart
 String? _validateEmail(String? value) {
   final emailRegex = RegExp(r'^[a-zA-Z0-9._%+\-]+@[a-zA-Z0-9.\-]+\.[a-zA-Z]{2,}$');
@@ -150,7 +150,7 @@ String? _validateEmail(String? value) {
 }
 ```
 
-### Saving Data with SharedPreferences (Week 2 & 3)
+### Saving Data with SharedPreferences 
 ```dart
 // Save tasks
 final prefs = await SharedPreferences.getInstance();
@@ -161,7 +161,7 @@ final String? tasksJson = prefs.getString('tasks');
 final List<Task> tasks = json.decode(tasksJson!).map((e) => Task.fromMap(e)).toList();
 ```
 
-### Navigation (Week 1)
+### Navigation 
 ```dart
 Navigator.push(context, MaterialPageRoute(builder: (_) => const HomeScreen()));
 Navigator.pushReplacement(context, MaterialPageRoute(builder: (_) => const LoginScreen()));
@@ -169,11 +169,7 @@ Navigator.pushReplacement(context, MaterialPageRoute(builder: (_) => const Login
 
 ---
 
-## 👤 Author
 
-**[Your Name]**  
-Flutter Internship — Weeks 1–3  
-Deadline: 23rd March, 2026
 
 ---
 
